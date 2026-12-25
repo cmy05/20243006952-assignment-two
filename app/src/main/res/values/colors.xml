@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Signature colour used for the status bar, buttons and accent text. -->
+    <color name="purple">#FF6750A4</color>
+
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+
+    <!-- Adaptive launcher icon background layer. -->
+    <color name="ic_launcher_background">#FF6750A4</color>
+</resources>

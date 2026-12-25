@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        Material 3 light theme with no ActionBar: every screen supplies its own
+        artwork header. The purple primary colour drives the filled buttons,
+        radio buttons, text cursor and status bar so the whole app stays
+        consistent with the supplied screenshots.
+    -->
+    <style name="Base.Theme.AssignmentTwo" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/purple</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="android:windowBackground">@color/white</item>
+        <item name="android:statusBarColor">@color/purple</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:navigationBarColor">@color/black</item>
+    </style>
+
+    <style name="Theme.AssignmentTwo" parent="Base.Theme.AssignmentTwo" />
+</resources>
